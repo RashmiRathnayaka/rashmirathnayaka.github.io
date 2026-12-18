@@ -4,9 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rashmi Rathnayaka – Full-Stack Developer</title>
+    <meta name="description" content="Rashmi Rathnayaka — Full-stack developer and Software Engineer Intern at Sri Lanka Telecom. Projects in React, React Native, Node.js and TypeScript.">
+    <meta name="author" content="Rashmi Rathnayaka">
+    <meta name="theme-color" content="#111318">
+    <link rel="canonical" href="https://spiffy-macaron-24053d.netlify.app/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111318'/%3E%3Crect x='1.5' y='1.5' width='61' height='61' rx='12.5' fill='none' stroke='%23272b34' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='Menlo,Consolas,monospace' font-size='26' font-weight='700' fill='%237ea2e8' text-anchor='middle'%3ERR%3C/text%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://spiffy-macaron-24053d.netlify.app/">
+    <meta property="og:title" content="Rashmi Rathnayaka – Full-Stack Developer">
+    <meta property="og:description" content="Rashmi Rathnayaka — Full-stack developer and Software Engineer Intern at Sri Lanka Telecom. Projects in React, React Native, Node.js and TypeScript.">
+    <meta property="og:image" content="https://spiffy-macaron-24053d.netlify.app/Profile.jpg">
+    <meta property="og:image:width" content="680">
+    <meta property="og:image:height" content="800">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Rashmi Rathnayaka – Full-Stack Developer">
+    <meta name="twitter:description" content="Rashmi Rathnayaka — Full-stack developer and Software Engineer Intern at Sri Lanka Telecom. Projects in React, React Native, Node.js and TypeScript.">
+    <meta name="twitter:image" content="https://spiffy-macaron-24053d.netlify.app/Profile.jpg">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <style>
         * {
             margin: 0;
@@ -66,150 +84,10 @@
         /* ==========================================
            LOADING SCREEN
            ========================================== */
-        .loader {
-            position: fixed;
-            inset: 0;
-            background: var(--bg-primary);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-direction: column;
-            z-index: 10000;
-            transition: all 0.8s ease;
-        }
-
-        .loader.hidden {
-            opacity: 0;
-            visibility: hidden;
-        }
-
-        .loader-animation {
-            width: 60px;
-            height: 60px;
-            position: relative;
-        }
-
-        .loader-ring {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            border: 3px solid transparent;
-            border-radius: 50%;
-            animation: loaderSpin 1.5s linear infinite;
-        }
-
-        .loader-ring:nth-child(1) {
-            border-top-color: var(--accent-violet);
-        }
-
-        .loader-ring:nth-child(2) {
-            width: 80%;
-            height: 80%;
-            top: 10%;
-            left: 10%;
-            border-right-color: var(--accent-pink);
-            animation-duration: 1.2s;
-            animation-direction: reverse;
-        }
-
-        .loader-ring:nth-child(3) {
-            width: 60%;
-            height: 60%;
-            top: 20%;
-            left: 20%;
-            border-bottom-color: var(--accent-cyan);
-            animation-duration: 1s;
-        }
-
-        @keyframes loaderSpin {
-            to { transform: rotate(360deg); }
-        }
-
-        .loader-text {
-            margin-top: 30px;
-            font-size: 0.9rem;
-            color: var(--text-gray);
-            letter-spacing: 4px;
-            text-transform: uppercase;
-        }
 
         /* ==========================================
            BACKGROUND EFFECTS
            ========================================== */
-        .bg-wrapper {
-            position: fixed;
-            inset: 0;
-            z-index: -1;
-            overflow: hidden;
-        }
-
-        .bg-gradient-orb {
-            position: absolute;
-            border-radius: 50%;
-            filter: blur(120px);
-            opacity: 0.15;
-            animation: orbMove 20s ease-in-out infinite;
-        }
-
-        .bg-gradient-orb:nth-child(1) {
-            width: 600px;
-            height: 600px;
-            background: var(--accent-violet);
-            top: -200px;
-            left: -200px;
-        }
-
-        .bg-gradient-orb:nth-child(2) {
-            width: 500px;
-            height: 500px;
-            background: var(--accent-pink);
-            bottom: -150px;
-            right: -150px;
-            animation-delay: -7s;
-        }
-
-        .bg-gradient-orb:nth-child(3) {
-            width: 400px;
-            height: 400px;
-            background: var(--accent-cyan);
-            top: 40%;
-            left: 30%;
-            animation-delay: -14s;
-        }
-
-        @keyframes orbMove {
-            0%, 100% { transform: translate(0, 0) scale(1); }
-            33% { transform: translate(40px, -40px) scale(1.1); }
-            66% { transform: translate(-30px, 30px) scale(0.9); }
-        }
-
-        .bg-grid {
-            position: absolute;
-            inset: 0;
-            background-image: 
-                linear-gradient(rgba(139, 92, 246, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(139, 92, 246, 0.03) 1px, transparent 1px);
-            background-size: 80px 80px;
-        }
-
-        .bg-stars {
-            position: absolute;
-            inset: 0;
-        }
-
-        .star {
-            position: absolute;
-            width: 2px;
-            height: 2px;
-            background: white;
-            border-radius: 50%;
-            animation: twinkle 3s ease-in-out infinite;
-        }
-
-        @keyframes twinkle {
-            0%, 100% { opacity: 0.2; transform: scale(1); }
-            50% { opacity: 1; transform: scale(1.5); }
-        }
 
         /* ==========================================
            NAVIGATION
@@ -585,154 +463,12 @@
         }
 
         /* Animated Rings */
-        .video-ring {
-            position: absolute;
-            border-radius: 50%;
-            border: 2px solid;
-            animation: ringRotate linear infinite;
-        }
-
-        .video-ring-1 {
-            width: 420px;
-            height: 420px;
-            border-color: rgba(139, 92, 246, 0.3);
-            animation-duration: 20s;
-        }
-
-        .video-ring-2 {
-            width: 380px;
-            height: 380px;
-            border-color: rgba(236, 72, 153, 0.3);
-            animation-duration: 15s;
-            animation-direction: reverse;
-        }
-
-        .video-ring-3 {
-            width: 340px;
-            height: 340px;
-            border-color: rgba(6, 182, 212, 0.3);
-            animation-duration: 12s;
-        }
-
-        @keyframes ringRotate {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
 
         /* Orbiting Particles */
-        .orbit-particle {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            animation: orbitMove linear infinite;
-        }
-
-        .orbit-particle::before {
-            content: '';
-            position: absolute;
-            width: 12px;
-            height: 12px;
-            border-radius: 50%;
-            box-shadow: 0 0 20px currentColor;
-        }
-
-        .orbit-particle-1 {
-            animation-duration: 8s;
-            color: var(--accent-violet);
-        }
-
-        .orbit-particle-1::before {
-            background: var(--accent-violet);
-            top: 10px;
-            left: 50%;
-            transform: translateX(-50%);
-        }
-
-        .orbit-particle-2 {
-            animation-duration: 12s;
-            animation-direction: reverse;
-            color: var(--accent-pink);
-        }
-
-        .orbit-particle-2::before {
-            background: var(--accent-pink);
-            bottom: 20px;
-            right: 50px;
-            width: 10px;
-            height: 10px;
-        }
-
-        .orbit-particle-3 {
-            animation-duration: 15s;
-            color: var(--accent-cyan);
-        }
-
-        .orbit-particle-3::before {
-            background: var(--accent-cyan);
-            top: 50%;
-            left: 5px;
-            width: 8px;
-            height: 8px;
-        }
-
-        @keyframes orbitMove {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
 
         /* Glow Effect */
-        .video-glow {
-            position: absolute;
-            width: 300px;
-            height: 300px;
-            background: conic-gradient(
-                from 0deg,
-                var(--accent-violet),
-                var(--accent-pink),
-                var(--accent-cyan),
-                var(--accent-violet)
-            );
-            border-radius: 50%;
-            filter: blur(60px);
-            opacity: 0.4;
-            animation: glowRotate 10s linear infinite;
-        }
-
-        @keyframes glowRotate {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
 
         /* Animated Border */
-        .video-border {
-            position: absolute;
-            width: 320px;
-            height: 320px;
-            border-radius: 50%;
-            padding: 4px;
-            background: conic-gradient(
-                from 0deg,
-                var(--accent-violet),
-                var(--accent-pink),
-                var(--accent-cyan),
-                var(--accent-green),
-                var(--accent-violet)
-            );
-            animation: borderRotate 5s linear infinite;
-        }
-
-        .video-border::before {
-            content: '';
-            position: absolute;
-            inset: 4px;
-            background: var(--bg-primary);
-            border-radius: 50%;
-        }
-
-        @keyframes borderRotate {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
 
         /* Video Container */
         .profile-video-container {
@@ -755,54 +491,8 @@
         }
 
         /* Video Overlay Effects */
-        .video-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(
-                135deg,
-                rgba(139, 92, 246, 0.1),
-                transparent
-            );
-            pointer-events: none;
-            border-radius: 50%;
-        }
-
-        .video-scan-line {
-            position: absolute;
-            width: 100%;
-            height: 2px;
-            background: linear-gradient(90deg, transparent, rgba(6, 182, 212, 0.5), transparent);
-            animation: scanMove 4s linear infinite;
-            z-index: 15;
-        }
-
-        @keyframes scanMove {
-            0% { top: 0; }
-            100% { top: 100%; }
-        }
 
         /* Floating Tech Icons */
-        .floating-tech {
-            position: absolute;
-            width: 50px;
-            height: 50px;
-            background: var(--bg-card);
-            border-radius: 14px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 1.5rem;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-            animation: techFloat 4s ease-in-out infinite;
-            z-index: 20;
-            transition: all 0.3s ease;
-            cursor: pointer;
-        }
-
-        .floating-tech:hover {
-            transform: scale(1.2);
-            box-shadow: 0 15px 40px rgba(139, 92, 246, 0.4);
-        }
 
         .floating-tech-1 { top: 5%; left: 10%; color: #e34c26; animation-delay: 0s; }
         .floating-tech-2 { top: 20%; right: 5%; color: #264de4; animation-delay: 0.5s; }
@@ -811,29 +501,7 @@
         .floating-tech-5 { top: 50%; left: -5%; color: #42b883; animation-delay: 2s; width: 45px; height: 45px; font-size: 1.3rem; }
         .floating-tech-6 { top: 50%; right: -5%; color: #cc6699; animation-delay: 2.5s; width: 45px; height: 45px; font-size: 1.3rem; }
 
-        @keyframes techFloat {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-12px); }
-        }
-
         /* Status Indicator */
-        .status-indicator {
-            position: absolute;
-            bottom: 55px;
-            right: 55px;
-            width: 28px;
-            height: 28px;
-            background: var(--accent-green);
-            border-radius: 50%;
-            border: 4px solid var(--bg-primary);
-            z-index: 25;
-            animation: statusPulse 2s ease-in-out infinite;
-        }
-
-        @keyframes statusPulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.5); }
-            50% { box-shadow: 0 0 0 12px rgba(16, 185, 129, 0); }
-        }
 
         /* ==========================================
            SOCIAL SIDEBAR
@@ -996,112 +664,11 @@
             object-fit: cover;
         }
 
-        .about-video-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(
-                180deg,
-                transparent 60%,
-                rgba(3, 3, 6, 0.8) 100%
-            );
-            pointer-events: none;
-        }
-
         /* Decorative Elements */
-        .about-deco-frame {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            border: 3px solid var(--accent-violet);
-            border-radius: 24px;
-            top: 25px;
-            left: 25px;
-            z-index: -1;
-            transition: all 0.4s ease;
-        }
-
-        .about-visual:hover .about-deco-frame {
-            top: 35px;
-            left: 35px;
-        }
-
-        .about-deco-dots {
-            position: absolute;
-            width: 150px;
-            height: 150px;
-            bottom: -30px;
-            right: -30px;
-            background: radial-gradient(var(--accent-violet) 2px, transparent 2px);
-            background-size: 15px 15px;
-            opacity: 0.5;
-            z-index: -2;
-        }
 
         /* Floating Elements */
-        .about-float-element {
-            position: absolute;
-            background: var(--bg-card);
-            border-radius: 16px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
-            animation: aboutFloat 5s ease-in-out infinite;
-            z-index: 10;
-        }
-
-        .about-float-1 {
-            width: 70px;
-            height: 70px;
-            top: -25px;
-            right: -25px;
-            font-size: 2rem;
-        }
-
-        .about-float-2 {
-            width: 60px;
-            height: 60px;
-            bottom: -20px;
-            left: -20px;
-            font-size: 1.8rem;
-            animation-delay: 1s;
-        }
-
-        .about-float-3 {
-            width: 55px;
-            height: 55px;
-            top: 40%;
-            right: -30px;
-            font-size: 1.5rem;
-            animation-delay: 2s;
-        }
-
-        @keyframes aboutFloat {
-            0%, 100% { transform: translateY(0) rotate(0deg); }
-            50% { transform: translateY(-15px) rotate(5deg); }
-        }
 
         /* Glowing Corner */
-        .about-corner-glow {
-            position: absolute;
-            width: 100px;
-            height: 100px;
-            background: var(--accent-pink);
-            border-radius: 50%;
-            filter: blur(50px);
-            opacity: 0.3;
-        }
-
-        .about-corner-glow-1 {
-            top: -30px;
-            left: -30px;
-        }
-
-        .about-corner-glow-2 {
-            bottom: -30px;
-            right: -30px;
-            background: var(--accent-cyan);
-        }
 
         /* About Content */
         .about-content h3 {
@@ -2166,11 +1733,6 @@
                 height: 260px;
             }
 
-            .video-border {
-                width: 280px;
-                height: 280px;
-            }
-
             .about-grid {
                 grid-template-columns: 1fr;
                 text-align: center;
@@ -2280,21 +1842,7 @@
                 height: 220px;
             }
 
-            .video-border {
-                width: 240px;
-                height: 240px;
-            }
-
-            .floating-tech {
-                width: 42px;
-                height: 42px;
-                font-size: 1.2rem;
-            }
-
             .floating-tech-5,
-            .floating-tech-6 {
-                display: none;
-            }
 
             .section,
             .about,
@@ -2348,8 +1896,6 @@
     </style>
     <!-- Natural theme: calmer, less "template" look. Overrides the styles above. -->
     <style id="natural-theme">
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
         :root {
             --bg-primary: #111318;
             --bg-secondary: #15181e;
@@ -2673,25 +2219,6 @@
     </style>
 </head>
 <body>
-    <!-- Loading Screen -->
-    <div class="loader">
-        <div class="loader-animation">
-            <div class="loader-ring"></div>
-            <div class="loader-ring"></div>
-            <div class="loader-ring"></div>
-        </div>
-        <div class="loader-text">Loading</div>
-    </div>
-
-    <!-- Background Effects -->
-    <div class="bg-wrapper">
-        <div class="bg-gradient-orb"></div>
-        <div class="bg-gradient-orb"></div>
-        <div class="bg-gradient-orb"></div>
-        <div class="bg-grid"></div>
-        <div class="bg-stars" id="stars"></div>
-    </div>
-
     <!-- Navigation -->
     <nav>
         <a href="#" class="logo">
@@ -2760,64 +2287,11 @@
                 </div>
             </div>
 
-            <!-- Profile Video Animation -->
             <div class="hero-visual">
                 <div class="profile-video-wrapper">
-                    <!-- Animated Rings -->
-                    <div class="video-ring video-ring-1"></div>
-                    <div class="video-ring video-ring-2"></div>
-                    <div class="video-ring video-ring-3"></div>
-
-                    <!-- Orbiting Particles -->
-                    <div class="orbit-particle orbit-particle-1"></div>
-                    <div class="orbit-particle orbit-particle-2"></div>
-                    <div class="orbit-particle orbit-particle-3"></div>
-
-                    <!-- Glow Effect -->
-                    <div class="video-glow"></div>
-
-                    <!-- Animated Border -->
-                    <div class="video-border"></div>
-
-                    <!-- Video Container -->
                     <div class="profile-video-container">
-                        <!-- 
-                        ⚠️ REPLACE THIS VIDEO URL WITH YOUR OWN VIDEO
-                        You can use:
-                        1. Your own recorded video
-                        2. Animated avatar video
-                        3. Free stock video from Pexels/Pixabay
-                        -->
-                        <video 
-                            class="profile-video" 
-                            autoplay 
-                            loop 
-                            muted 
-                            playsinline
-                            poster="Profile.jpg"
-                        >
-                            <!-- Option 1: Use a free animated video -->
-                            <source src="https://app.pixverse.ai/home?detail=video&id=389920261286845&platform=web" type="video/mp4">
-                            
-                            <!-- Fallback image if video doesn't load -->
-                            Your browser does not support the video tag.
-                        </video>
-                        
-                        <!-- Video Overlay -->
-                        <div class="video-overlay"></div>
-                        <div class="video-scan-line"></div>
+                        <img class="profile-video" src="Profile.jpg" alt="Rashmi Rathnayaka" width="680" height="800">
                     </div>
-
-                    <!-- Floating Tech Icons -->
-                    <div class="floating-tech floating-tech-1"><i class="fab fa-html5"></i></div>
-                    <div class="floating-tech floating-tech-2"><i class="fab fa-css3-alt"></i></div>
-                    <div class="floating-tech floating-tech-3"><i class="fab fa-js"></i></div>
-                    <div class="floating-tech floating-tech-4"><i class="fab fa-react"></i></div>
-                    <div class="floating-tech floating-tech-5"><i class="devicon-kotlin-plain colored"></i></div>
-                    <div class="floating-tech floating-tech-6"><i class="fab fa-node-js"></i></div>
-
-                    <!-- Status Indicator -->
-                    <div class="status-indicator"></div>
                 </div>
                 <div class="code-card" aria-label="About Rashmi in code">
                     <div class="code-card-bar"><i></i><i></i><i></i><span>rashmi.js</span></div>
@@ -2844,43 +2318,11 @@
             </div>
 
             <div class="about-grid">
-                <!-- About Video Animation -->
                 <div class="about-visual animate-on-scroll">
                     <div class="about-video-wrapper">
-                        <!-- Corner Glows -->
-                        <div class="about-corner-glow about-corner-glow-1"></div>
-                        <div class="about-corner-glow about-corner-glow-2"></div>
-
-                        <!-- Video Frame -->
                         <div class="about-video-frame">
-                            <!-- 
-                            ⚠️ REPLACE THIS VIDEO URL WITH YOUR OWN VIDEO
-                            Options:
-                            1. A different video of yourself
-                            2. A coding/working video
-                            3. Animated illustration video
-                            -->
-                            <video 
-                                class="about-video" 
-                                autoplay 
-                                loop 
-                                muted 
-                                playsinline
-                                poster="Profile.jpg"
-                            >
-                                <source src="https://assets.mixkit.co/videos/preview/mixkit-young-woman-talking-on-video-call-with-laptop-4620-large.mp4" type="video/mp4">
-                            </video>
-                            <div class="about-video-overlay"></div>
+                            <img class="about-video" src="Profile.jpg" alt="Rashmi Rathnayaka" loading="lazy" width="680" height="800">
                         </div>
-
-                        <!-- Decorative Elements -->
-                        <div class="about-deco-frame"></div>
-                        <div class="about-deco-dots"></div>
-
-                        <!-- Floating Elements -->
-                        <div class="about-float-element about-float-1">💻</div>
-                        <div class="about-float-element about-float-2">🎨</div>
-                        <div class="about-float-element about-float-3">✨</div>
                     </div>
                 </div>
 
@@ -3541,25 +2983,6 @@
     <div class="scroll-top"><i class="fas fa-arrow-up"></i></div>
 
     <script>
-        // Loading Screen
-        window.addEventListener('load', () => {
-            setTimeout(() => {
-                document.querySelector('.loader').classList.add('hidden');
-            }, 1500);
-        });
-
-        // Generate Stars
-        const starsContainer = document.getElementById('stars');
-        for (let i = 0; i < 100; i++) {
-            const star = document.createElement('div');
-            star.className = 'star';
-            star.style.left = Math.random() * 100 + '%';
-            star.style.top = Math.random() * 100 + '%';
-            star.style.animationDelay = Math.random() * 3 + 's';
-            star.style.animationDuration = (Math.random() * 2 + 2) + 's';
-            starsContainer.appendChild(star);
-        }
-
         // Navigation
         const nav = document.querySelector('nav');
         const navToggle = document.querySelector('.nav-toggle');
