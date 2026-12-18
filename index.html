@@ -2576,6 +2576,77 @@
         .form-group input:focus, .form-group textarea:focus { border-color: var(--accent-blue) !important; }
 
         footer { border-top: 1px solid var(--line); }
+
+        /* ---- Tech accents ---- */
+        /* Monospace accents for small labels */
+        .section-tag, .timeline-date, .project-category, .hero-badge,
+        .skill-level-tag, .skill-tag {
+            font-family: 'JetBrains Mono', ui-monospace, monospace !important;
+        }
+        .section-tag {
+            text-transform: none !important;
+            letter-spacing: 0 !important;
+            font-size: 0.9rem !important;
+        }
+
+        /* Subtle dot grid behind the hero only */
+        .hero {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px) !important;
+            background-size: 24px 24px !important;
+            -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+            mask-image: linear-gradient(to bottom, #000 70%, transparent);
+        }
+
+        /* Code card in the hero */
+        .hero-visual { flex-direction: column; }
+        .profile-video-wrapper { z-index: 1; }
+        .code-card {
+            width: 440px;
+            margin: -70px 0 0 -170px;
+            position: relative;
+            z-index: 5;
+            background: #161a21;
+            border: 1px solid #2c313c;
+            border-radius: 12px;
+            overflow: hidden;
+            font-family: 'JetBrains Mono', ui-monospace, monospace;
+            font-size: 0.76rem;
+            line-height: 1.7;
+            text-align: left;
+        }
+        .code-card-bar {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 9px 14px;
+            border-bottom: 1px solid #2c313c;
+            color: #7b8392;
+            font-size: 0.72rem;
+        }
+        .code-card-bar i {
+            width: 9px; height: 9px; border-radius: 50%;
+            background: #3a404c; display: inline-block;
+        }
+        .code-card-bar span { margin-left: 8px; }
+        .code-card pre {
+            margin: 0;
+            padding: 14px 16px;
+            white-space: pre;
+            overflow-x: auto;
+            color: #d4d8e0;
+            font-family: inherit;
+        }
+        .code-card .k { color: #c39ac9; }
+        .code-card .p { color: #9cc3ff; }
+        .code-card .s { color: #b5d7a8; }
+        .code-card .c { color: #7b8392; }
+
+        @media (max-width: 1200px) {
+            .code-card { margin: -48px auto 0; max-width: 92vw; }
+        }
+        @media (max-width: 480px) {
+            .code-card { width: 92%; font-size: 0.72rem; }
+        }
     </style>
 </head>
 <body>
@@ -2740,6 +2811,15 @@
                     <!-- Status Indicator -->
                     <div class="status-indicator"></div>
                 </div>
+                <div class="code-card" aria-label="About Rashmi in code">
+                    <div class="code-card-bar"><i></i><i></i><i></i><span>rashmi.js</span></div>
+<pre><span class="k">const</span> rashmi = {
+  <span class="p">role</span>: <span class="s">"Software Engineer Intern @ SLT"</span>,
+  <span class="p">stack</span>: [<span class="s">"React"</span>, <span class="s">"TypeScript"</span>, <span class="s">"Node.js"</span>, <span class="s">"PostgreSQL"</span>],
+  <span class="p">building</span>: <span class="s">"Multi-tenant HR SaaS"</span>,
+  <span class="p">openTo</span>: <span class="s">"full-stack roles"</span>
+};</pre>
+                </div>
             </div>
         </div>
     </section>
@@ -2750,7 +2830,7 @@
     <section class="about" id="about">
         <div class="about-container">
             <div class="section-header animate-on-scroll">
-                <span class="section-tag"><i class="fas fa-user"></i> About Me</span>
+                <span class="section-tag">// about</span>
                 <h2 class="section-title">Who <span>I Am</span></h2>
                 <p class="section-desc">Learn more about my journey and what drives me to create amazing web experiences</p>
             </div>
@@ -2869,7 +2949,7 @@
     <section class="skills" id="skills">
         <div class="skills-container">
             <div class="section-header animate-on-scroll">
-                <span class="section-tag"><i class="fas fa-code"></i> My Skills</span>
+                <span class="section-tag">// skills</span>
                 <h2 class="section-title">What <span>I Do</span></h2>
                 <p class="section-desc">Technologies and tools I use to bring ideas to life</p>
             </div>
@@ -3061,7 +3141,7 @@
     <section class="projects" id="projects">
         <div class="projects-container">
             <div class="section-header animate-on-scroll">
-                <span class="section-tag"><i class="fas fa-folder-open"></i> My Work</span>
+                <span class="section-tag">// projects</span>
                 <h2 class="section-title">Featured <span>Projects</span></h2>
                 <p class="section-desc">Some of my recent projects that showcase my skills</p>
             </div>
@@ -3148,7 +3228,7 @@
     <section class="experience" id="experience">
         <div class="experience-container">
             <div class="section-header animate-on-scroll">
-                <span class="section-tag"><i class="fas fa-briefcase"></i> Journey</span>
+                <span class="section-tag">// journey</span>
                 <h2 class="section-title">Education & <span>Qualifications</span></h2>
                 <p class="section-desc">My professional journey and academic background</p>
             </div>
@@ -3189,7 +3269,7 @@
 
             <div class="certificates-section" id="certificates">
                 <div class="section-header animate-on-scroll">
-                    <span class="section-tag"><i class="fas fa-award"></i> Achievements</span>
+                    <span class="section-tag">// certificates</span>
                     <h2 class="section-title">My <span>Certificates</span></h2>
                     <p class="section-desc">Some of my professional courses and certifications I've completed</p>
                 </div>
@@ -3278,7 +3358,7 @@
     <section class="contact" id="contact">
         <div class="contact-container">
             <div class="section-header animate-on-scroll">
-                <span class="section-tag"><i class="fas fa-envelope"></i> Contact</span>
+                <span class="section-tag">// contact</span>
                 <h2 class="section-title">Get In <span>Touch</span></h2>
                 <p class="section-desc">Have a project in mind? Let's work together!</p>
             </div>
