@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Frontend Developer Intern | Portfolio</title>
+    <title>Rashmi Rathnayaka – Full-Stack Developer</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -2649,6 +2649,27 @@
         @media (max-width: 480px) {
             .code-card { width: 92%; font-size: 0.72rem; }
         }
+        /* Project thumbnails without screenshots */
+        .project-thumb {
+            display: flex; align-items: center; justify-content: center;
+            background: #14171d;
+            background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 18px 18px;
+            border-bottom: 1px solid var(--line);
+        }
+        .thumb-code { text-align: center; font-family: 'JetBrains Mono', ui-monospace, monospace; }
+        .thumb-name { display: block; color: var(--text-white); font-size: 1.15rem; }
+        .thumb-sub { display: block; color: var(--text-muted); font-size: 0.8rem; margin-top: 6px; }
+        .project-image { border-bottom: 1px solid var(--line); }
+        .project-image.phone-shot { background: #14171d; }
+        .project-image.phone-shot img { object-fit: contain !important; }
+        .project-card:hover .project-image img { transform: none !important; }
+        .project-links-inline { display: flex; gap: 18px; margin-top: 16px; }
+        .project-links-inline a {
+            font-family: 'JetBrains Mono', ui-monospace, monospace;
+            font-size: 0.82rem; color: var(--accent-blue); text-decoration: none;
+        }
+        .project-links-inline a:hover { text-decoration: underline; }
     </style>
 </head>
 <body>
@@ -2677,7 +2698,7 @@
             <div class="logo-icon">
                 <i class="fas fa-code"></i>
             </div>
-            <span class="logo-text">Portfolio</span>
+            <span class="logo-text">Rashmi Rathnayaka</span>
         </a>
         <ul class="nav-menu">
             <li><a href="#home">Home</a></li>
@@ -2698,7 +2719,6 @@
     <div class="social-sidebar">
         <a href="https://github.com/RashmiRathnayaka"><i class="fab fa-github"></i></a>
         <a href="https://www.linkedin.com/in/rashmi-rathnayaka/"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://www.facebook.com/rashmi.rathnayaka.401075"><i class="fab fa-facebook"></i></a>
         <a href="https://wa.me/94755197475"><i class="fab fa-whatsapp"></i></a>
     </div>
 
@@ -2715,7 +2735,7 @@
             <div class="hero-content">
                 <div class="hero-badge">
                     <span class="badge-dot"></span>
-                    <span>Available for Internships</span>
+                    <span>Open to full-stack roles</span>
                 </div>
                 <p class="hero-greeting">
                     <span class="wave">👋</span> Hello, I'm
@@ -2728,7 +2748,7 @@
                     <span class="role-text typewriter" id="typewriter"></span>
                 </div>
                 <p class="hero-desc">
-                    Professional & Concise A Computer Science undergraduate with hands-on experience in full-stack development, test automation, and responsive UI design. Passionate about building scalable, user-centric web applications and continuously expanding technical expertise through real-world projects.
+                    IT undergraduate at SLIIT and Software Engineer Intern at Sri Lanka Telecom. I build full-stack web and mobile apps with React, React Native, Node.js and TypeScript — most recently a multi-tenant HR SaaS and a Sinhala-first, AI-assisted plant-care app.
                 </p>
                 <div class="hero-btns">
                     <a href="#projects" class="btn btn-primary">
@@ -2737,20 +2757,6 @@
                     <a href="#contact" class="btn btn-outline">
                         <i class="fas fa-paper-plane"></i> Get in Touch
                     </a>
-                </div>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <div class="stat-num">5+</div>
-                        <div class="stat-label">Projects</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-num">3+</div>
-                        <div class="stat-label">Years Learning</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-num">100%</div>
-                        <div class="stat-label">Dedication</div>
-                    </div>
                 </div>
             </div>
 
@@ -2834,7 +2840,7 @@
             <div class="section-header animate-on-scroll">
                 <span class="section-tag">// about</span>
                 <h2 class="section-title">Who <span>I Am</span></h2>
-                <p class="section-desc">Learn more about my journey and what drives me to create amazing web experiences</p>
+                <p class="section-desc">A little about me and how I work</p>
             </div>
 
             <div class="about-grid">
@@ -2882,7 +2888,7 @@
                 <div class="about-content animate-on-scroll">
                     <h3>Software Engineer Intern</h3>
                     <p>
-                        Hi! I'm <strong>Rashmi Rathnayaka</strong>, a Computer Science undergraduate with a 
+                        Hi! I'm <strong>Rashmi Rathnayaka</strong>, an IT undergraduate at SLIIT with a 
                         strong foundation in frontend development and a growing passion for full-stack engineering.
                     </p>
                     <p>
@@ -2927,7 +2933,7 @@
                             <i class="fas fa-graduation-cap"></i>
                             <div class="info-text">
                                 <label>Education</label>
-                                <span>B.Sc Computer Science</span>
+                                <span>BSc (Hons) in IT – SLIIT</span>
                             </div>
                         </div>
                     </div>
@@ -2953,7 +2959,7 @@
             <div class="section-header animate-on-scroll">
                 <span class="section-tag">// skills</span>
                 <h2 class="section-title">What <span>I Do</span></h2>
-                <p class="section-desc">Technologies and tools I use to bring ideas to life</p>
+                <p class="section-desc">The tools I work with day to day</p>
             </div>
 
             <!-- Skill Cards -->
@@ -3145,80 +3151,129 @@
             <div class="section-header animate-on-scroll">
                 <span class="section-tag">// projects</span>
                 <h2 class="section-title">Featured <span>Projects</span></h2>
-                <p class="section-desc">Some of my recent projects that showcase my skills</p>
+                <p class="section-desc">Things I've built at work, at university and on my own</p>
             </div>
 
             <div class="projects-filter animate-on-scroll">
-                <button class="filter-btn active">All</button>
-                <button class="filter-btn">React</button>
-                <button class="filter-btn">Figma</button>
-                <button class="filter-btn">Kotlin</button>
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="design">Design</button>
             </div>
 
             <div class="projects-grid">
-                <div class="project-card animate-on-scroll">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1555421689-d68471e189f2?w=600" alt="Project">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/RashmiRathnayaka/All-in-one-Personal-Assistance-App" class="project-link"><i class="fab fa-github"></i></a>
-                                <a href="https://www.linkedin.com/posts/dinithi-navoda-40a523198_mernstack-webapp-studentproject-ugcPost-7349740914690445312-7PKY?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFblK_cBDyKZ-wWYg6qL-j2XIlrg7hkJAfI" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                            </div>
-                        </div>
+                <div class="project-card animate-on-scroll" data-cat="web mobile">
+                    <div class="project-image project-thumb">
+                        <div class="thumb-code"><span class="thumb-name">employee-saas/</span><span class="thumb-sub">multi-tenant HR platform</span></div>
                     </div>
                     <div class="project-content">
-                        <span class="project-category"><i class="fab fa-react"></i> React</span>
-                        <h4>All-in-one Personal Assistance Application</h4>
-                        <p>Admin dashboard with real-time analytics and beautiful UI.</p>
+                        <span class="project-category"><i class="fas fa-building"></i> Full-Stack · SaaS</span>
+                        <h4>Employee Management SaaS</h4>
+                        <p>A multi-tenant HR platform companies can subscribe to: leave approval workflows, GPS attendance, sick-leave proofs, PayHere subscription billing and a mobile app for employees. In progress.</p>
+                        <div class="project-tech">
+                            <span>TypeScript</span>
+                            <span>Node.js</span>
+                            <span>Prisma</span>
+                            <span>PostgreSQL</span>
+                            <span>React</span>
+                            <span>Expo</span>
+                        </div>
+                        <div class="project-links-inline">
+                            <a href="https://github.com/RashmiRathnayaka/employee-saas" target="_blank" rel="noopener">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-cat="mobile">
+                    <div class="project-image phone-shot">
+                        <img src="https://raw.githubusercontent.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide/main/Screenshots./HomePage.jpeg" alt="Project screenshot" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category"><i class="fas fa-seedling"></i> Mobile · AI</span>
+                        <h4>Pala Mithura (පැළ මිතුරා)</h4>
+                        <p>A Sinhala-first plant-care app for Sri Lankan growers, with crop guides, a garden tracker and AI-assisted plant problem analysis that an Agricultural Instructor reviews before it becomes advice.</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Claude API</span>
+                        </div>
+                        <div class="project-links-inline">
+                            <a href="https://github.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide" target="_blank" rel="noopener">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-cat="web">
+                    <div class="project-image project-thumb">
+                        <div class="thumb-code"><span class="thumb-name">public-service/</span><span class="thumb-sub">MVP · Sri Lanka Telecom</span></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category"><i class="fas fa-briefcase"></i> Internship · SLT</span>
+                        <h4>Public Service Management System (MVP)</h4>
+                        <p>Internship work at Sri Lanka Telecom: business process analysis, workflow design, Figma prototypes and React.js frontend modules, built with an MVP approach.</p>
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>JavaScript</span>
+                            <span>Figma</span>
+                            <span>Jira</span>
+                            <span>GitHub</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-cat="web">
+                    <div class="project-image">
+                        <img src="https://raw.githubusercontent.com/RashmiRathnayaka/All-in-one-Personal-Assistance-App/main/screenshots/booking-3-my-bookings.png" alt="Project screenshot" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category"><i class="fab fa-react"></i> Full-Stack · Group project</span>
+                        <h4>All-in-one Personal Assistance App</h4>
+                        <p>A MERN platform connecting users with household service providers. I built the booking module for users and admins (book, track, cancel, reschedule) and a hybrid FAQ + Google Gemini chatbot.</p>
                         <div class="project-tech">
                             <span>MongoDB</span>
                             <span>Express.js</span>
                             <span>React.js</span>
                             <span>Node.js</span>
+                            <span>Gemini API</span>
+                        </div>
+                        <div class="project-links-inline">
+                            <a href="https://github.com/RashmiRathnayaka/All-in-one-Personal-Assistance-App" target="_blank" rel="noopener">GitHub →</a>
                         </div>
                     </div>
                 </div>
-
-                <div class="project-card animate-on-scroll">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600" alt="Project">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/RashmiRathnayaka/Portfolio-Design-Figma" class="project-link"><i class="fab fa-github"></i></a>
-                                <a href="https://www.figma.com/design/rTf46yEfl8YkcKOSjaUxEZ/Portfolio-Design?node-id=0-1&p=f&t=LHIAtESXPua55VYc-0" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                            </div>
-                        </div>
+                <div class="project-card animate-on-scroll" data-cat="mobile">
+                    <div class="project-image project-thumb">
+                        <div class="thumb-code"><span class="thumb-name">finance-tracker/</span><span class="thumb-sub">Android · Kotlin</span></div>
                     </div>
                     <div class="project-content">
-                        <span class="project-category"><i class="fab fa-figma"></i> Figma</span>
+                        <span class="project-category"><i class="devicon-kotlin-plain"></i> Mobile · Android</span>
+                        <h4>Finance Tracker App</h4>
+                        <p>An Android app for tracking income and expenses with custom categories and monthly budget monitoring.</p>
+                        <div class="project-tech">
+                            <span>Kotlin</span>
+                            <span>Android Studio</span>
+                            <span>Mobile UI/UX</span>
+                        </div>
+                        <div class="project-links-inline">
+                            <a href="https://github.com/RashmiRathnayaka/Finance_Tracker" target="_blank" rel="noopener">GitHub →</a>
+                            <a href="https://www.linkedin.com/posts/rashmi-rathnayaka_androiddev-kotlin-androidstudio-activity-7365085117268021248-6dPM" target="_blank" rel="noopener">Post →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-cat="design">
+                    <div class="project-image project-thumb">
+                        <div class="thumb-code"><span class="thumb-name">portfolio-design/</span><span class="thumb-sub">Figma</span></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category"><i class="fab fa-figma"></i> UI/UX · Figma</span>
                         <h4>Portfolio Design</h4>
-                        <p>User-friendly platform for creating clean and professional tech portfolios.</p>
+                        <p>A personal portfolio UI designed in Figma with Home, About, Projects, Services and Contact sections.</p>
                         <div class="project-tech">
                             <span>Figma</span>
                             <span>Prototyping</span>
                             <span>Wireframing</span>
                         </div>
-                    </div>
-                </div>
-
-                <div class="project-card animate-on-scroll">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600" alt="Project">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/RashmiRathnayaka/Finance_Tracker" class="project-link"><i class="fab fa-github"></i></a>
-                                <a href="https://www.linkedin.com/posts/rashmi-rathnayaka_androiddev-kotlin-androidstudio-activity-7365085117268021248-6dPM?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFblK_cBDyKZ-wWYg6qL-j2XIlrg7hkJAfI" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category"><i class="devicon-kotlin-plain colored"></i> Kotlin</span>
-                        <h4>Finance Tracker App</h4>
-                        <p>Comprehensive app for tracking financial transactions and managing budgets.</p>
-                        <div class="project-tech">
-                            <span>Android Studio</span>
-                            <span>Kotlin</span>
-                            <span>Mobile UI/UX Design</span>
+                        <div class="project-links-inline">
+                            <a href="https://www.figma.com/design/rTf46yEfl8YkcKOSjaUxEZ/Portfolio-Design?node-id=0-1&p=f&t=LHIAtESXPua55VYc-0" target="_blank" rel="noopener">Figma →</a>
+                            <a href="https://github.com/RashmiRathnayaka/Portfolio-Design-Figma" target="_blank" rel="noopener">GitHub →</a>
                         </div>
                     </div>
                 </div>
@@ -3231,8 +3286,8 @@
         <div class="experience-container">
             <div class="section-header animate-on-scroll">
                 <span class="section-tag">// journey</span>
-                <h2 class="section-title">Education & <span>Qualifications</span></h2>
-                <p class="section-desc">My professional journey and academic background</p>
+                <h2 class="section-title">Experience & <span>Education</span></h2>
+                <p class="section-desc">Where I've worked and studied</p>
             </div>
 
             
@@ -3241,10 +3296,19 @@
                 <div class="timeline-item animate-on-scroll">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
+                        <span class="timeline-date">Jun 2026 - Present</span>
+                        <h4>Software Engineer Intern</h4>
+                        <h5>Sri Lanka Telecom (SLT) · Colombo</h5>
+                        <p>Contributing to Public Service Management modules using an MVP-based approach — analysing business requirements, preparing process flow diagrams, designing UI prototypes in Figma and building frontend modules with React.js, working with the team through Jira and GitHub.</p>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
                         <span class="timeline-date">2023 - Present</span>
                         <h4>BSc (Hons) in Information Technology</h4>
                         <h5>Sri Lanka Institute of Information Technology</h5>
-                        <p>Currently advancing my tech expertise with hands-on projects, aiming to build a career as a frontend developer.</p>
+                        <p>Currently advancing my tech expertise with hands-on projects, aiming to build a career as a full-stack software engineer.</p>
                     </div>
                 </div>
 
@@ -3362,15 +3426,15 @@
             <div class="section-header animate-on-scroll">
                 <span class="section-tag">// contact</span>
                 <h2 class="section-title">Get In <span>Touch</span></h2>
-                <p class="section-desc">Have a project in mind? Let's work together!</p>
+                <p class="section-desc">Have a role or a project in mind? I'd be glad to hear about it.</p>
             </div>
 
             <div class="contact-grid">
                 <div class="contact-info animate-on-scroll">
-                    <h3>Let's create <span>something amazing</span> together!</h3>
+                    <h3>Let's <span>talk</span></h3>
                     <p>
-                        I'm currently looking for internship opportunities where I can 
-                        contribute and grow. If you need a passionate developer, let's connect!
+                        I'm open to full-stack software engineering roles. The quickest
+                        way to reach me is by email.
                     </p>
 
                     <div class="contact-details">
@@ -3432,13 +3496,12 @@
                 <div class="footer-brand">
                     <a href="#" class="logo">
                         <div class="logo-icon"><i class="fas fa-code"></i></div>
-                        <span class="logo-text">Portfolio</span>
+                        <span class="logo-text">Rashmi Rathnayaka</span>
                     </a>
-                    <p>A dedicated software engineer building scalable, efficient solutions.</p>
+                    <p>Full-stack developer based in Gampaha, Sri Lanka.</p>
                     <div class="footer-social">
                         <a href="https://github.com/RashmiRathnayaka"><i class="fab fa-github"></i></a>
                         <a href="https://www.linkedin.com/in/rashmi-rathnayaka"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://www.facebook.com/rashmi.rathnayaka.401075"><i class="fab fa-facebook"></i></a>
                         <a href="https://wa.me/94755197475"><i class="fab fa-whatsapp"></i></a>
                     </div>
                 </div>
@@ -3634,6 +3697,15 @@
                 }
             });
         })();
+        // Project filter
+        document.querySelectorAll('.filter-btn[data-filter]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const f = btn.dataset.filter;
+                document.querySelectorAll('.project-card[data-cat]').forEach(card => {
+                    card.style.display = (f === 'all' || card.dataset.cat.split(' ').includes(f)) ? '' : 'none';
+                });
+            });
+        });
     </script>
 </body>
 </html>
