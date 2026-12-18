@@ -2216,6 +2216,23 @@
             font-size: 0.82rem; color: var(--accent-blue); text-decoration: none;
         }
         .project-links-inline a:hover { text-decoration: underline; }
+        .project-tree {
+            display: flex; align-items: center;
+            background: #14171d;
+            border-bottom: 1px solid var(--line);
+            padding: 0 26px;
+        }
+        .project-tree pre {
+            margin: 0;
+            font-family: 'JetBrains Mono', ui-monospace, monospace;
+            font-size: 0.82rem; line-height: 1.85;
+            white-space: pre; overflow: hidden;
+        }
+        .project-tree .t-pre { color: #4b5261; }
+        .project-tree .t-root { color: var(--text-white); }
+        .project-tree .t-dir { color: var(--accent-blue); }
+        .project-tree .t-file { color: var(--text-light); }
+        .project-tree .t-com { color: var(--text-muted); }
     </style>
 </head>
 <body>
@@ -2605,8 +2622,13 @@
 
             <div class="projects-grid">
                 <div class="project-card animate-on-scroll" data-cat="web mobile">
-                    <div class="project-image project-thumb">
-                        <div class="thumb-code"><span class="thumb-name">employee-saas/</span><span class="thumb-sub">multi-tenant HR platform</span></div>
+                    <div class="project-image project-tree">
+<pre><span class="t-pre"></span><span class="t-root">employee-saas/</span>
+<span class="t-pre">├─ </span><span class="t-dir">apps/api</span><span class="t-com">  # Express + Prisma</span>
+<span class="t-pre">├─ </span><span class="t-dir">apps/web</span><span class="t-com">  # React + Vite</span>
+<span class="t-pre">├─ </span><span class="t-dir">apps/mobile</span><span class="t-com">  # Expo</span>
+<span class="t-pre">├─ </span><span class="t-dir">packages/shared</span><span class="t-com">  # Zod schemas</span>
+<span class="t-pre">└─ </span><span class="t-file">docker-compose.yml</span></pre>
                     </div>
                     <div class="project-content">
                         <span class="project-category"><i class="fas fa-building"></i> Full-Stack · SaaS</span>
@@ -2626,8 +2648,13 @@
                     </div>
                 </div>
                 <div class="project-card animate-on-scroll" data-cat="mobile">
-                    <div class="project-image phone-shot">
-                        <img src="https://raw.githubusercontent.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide/main/Screenshots./HomePage.jpeg" alt="Project screenshot" loading="lazy">
+                    <div class="project-image project-tree">
+<pre><span class="t-pre"></span><span class="t-root">pala-mithura/</span>
+<span class="t-pre">├─ </span><span class="t-dir">mobile/</span><span class="t-com">  # Expo app</span>
+<span class="t-pre">│  └─ </span><span class="t-dir">src/</span>
+<span class="t-pre">├─ </span><span class="t-dir">backend/</span><span class="t-com">  # Express + MongoDB</span>
+<span class="t-pre">│  ├─ </span><span class="t-dir">src/</span>
+<span class="t-pre">│  └─ </span><span class="t-dir">tests/</span><span class="t-com">  # 62 tests</span></pre>
                     </div>
                     <div class="project-content">
                         <span class="project-category"><i class="fas fa-seedling"></i> Mobile · AI</span>
@@ -2645,8 +2672,12 @@
                     </div>
                 </div>
                 <div class="project-card animate-on-scroll" data-cat="web">
-                    <div class="project-image project-thumb">
-                        <div class="thumb-code"><span class="thumb-name">public-service/</span><span class="thumb-sub">MVP · Sri Lanka Telecom</span></div>
+                    <div class="project-image project-tree">
+<pre><span class="t-pre"></span><span class="t-root">public-service-mvp/</span>
+<span class="t-pre">├─ </span><span class="t-dir">01-requirements/</span>
+<span class="t-pre">├─ </span><span class="t-dir">02-process-flows/</span>
+<span class="t-pre">├─ </span><span class="t-dir">03-figma-prototypes/</span>
+<span class="t-pre">└─ </span><span class="t-dir">04-react-frontend/</span></pre>
                     </div>
                     <div class="project-content">
                         <span class="project-category"><i class="fas fa-briefcase"></i> Internship · SLT</span>
@@ -2662,8 +2693,13 @@
                     </div>
                 </div>
                 <div class="project-card animate-on-scroll" data-cat="web">
-                    <div class="project-image">
-                        <img src="https://raw.githubusercontent.com/RashmiRathnayaka/All-in-one-Personal-Assistance-App/main/screenshots/booking-3-my-bookings.png" alt="Project screenshot" loading="lazy">
+                    <div class="project-image project-tree">
+<pre><span class="t-pre"></span><span class="t-root">all-in-one-app/</span>
+<span class="t-pre">├─ </span><span class="t-dir">Frontend/</span><span class="t-com">  # React</span>
+<span class="t-pre">├─ </span><span class="t-dir">Backend/</span>
+<span class="t-pre">│  ├─ </span><span class="t-dir">controllers/</span>
+<span class="t-pre">│  ├─ </span><span class="t-dir">routes/</span><span class="t-com">  # bookings</span>
+<span class="t-pre">│  └─ </span><span class="t-dir">services/</span><span class="t-com">  # Gemini chatbot</span></pre>
                     </div>
                     <div class="project-content">
                         <span class="project-category"><i class="fab fa-react"></i> Full-Stack · Group project</span>
@@ -2682,8 +2718,12 @@
                     </div>
                 </div>
                 <div class="project-card animate-on-scroll" data-cat="mobile">
-                    <div class="project-image project-thumb">
-                        <div class="thumb-code"><span class="thumb-name">finance-tracker/</span><span class="thumb-sub">Android · Kotlin</span></div>
+                    <div class="project-image project-tree">
+<pre><span class="t-pre"></span><span class="t-root">finance-tracker/</span>
+<span class="t-pre">├─ </span><span class="t-dir">app/src/main</span><span class="t-com">  # Kotlin</span>
+<span class="t-pre">├─ </span><span class="t-dir">gradle/</span>
+<span class="t-pre">├─ </span><span class="t-dir">screenshots/</span>
+<span class="t-pre">└─ </span><span class="t-file">build.gradle.kts</span></pre>
                     </div>
                     <div class="project-content">
                         <span class="project-category"><i class="devicon-kotlin-plain"></i> Mobile · Android</span>
@@ -2701,8 +2741,13 @@
                     </div>
                 </div>
                 <div class="project-card animate-on-scroll" data-cat="design">
-                    <div class="project-image project-thumb">
-                        <div class="thumb-code"><span class="thumb-name">portfolio-design/</span><span class="thumb-sub">Figma</span></div>
+                    <div class="project-image project-tree">
+<pre><span class="t-pre"></span><span class="t-root">portfolio-design.fig</span>
+<span class="t-pre">├─ </span><span class="t-file">Home</span><span class="t-com">  # frame</span>
+<span class="t-pre">├─ </span><span class="t-file">About</span><span class="t-com">  # frame</span>
+<span class="t-pre">├─ </span><span class="t-file">Projects</span><span class="t-com">  # frame</span>
+<span class="t-pre">├─ </span><span class="t-file">Services</span><span class="t-com">  # frame</span>
+<span class="t-pre">└─ </span><span class="t-file">Contact</span><span class="t-com">  # frame</span></pre>
                     </div>
                     <div class="project-content">
                         <span class="project-category"><i class="fab fa-figma"></i> UI/UX · Figma</span>
